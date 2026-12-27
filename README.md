@@ -5,7 +5,7 @@
 <h1 align="center">XYZ-Audio Control</h1>
 
 <p align="center">
-  <strong>Universal Windows Microphone DSP, Dual Neural AI Noise Suppression, Dedicated Virtual Audio Routing, and Live dB Monitoring.</strong>
+  <strong>Universal Windows Microphone DSP with Dual Routing Mode (Direct Mic APO Injection + Dedicated Virtual Cable), Standalone Multi-Model AI Noise Suppression, and Broadcast/Social LUFS (-14 YT/TikTok) Loudness Monitoring.</strong>
 </p>
 
 <p align="center">
@@ -23,19 +23,19 @@
 ## Showcase
 
 <p align="center">
-  <img src="assets/showcase_hero.png" alt="XYZ-Audio Control Live Interface" width="94%" />
+  <img src="assets/showcase_hero.png" alt="XYZ-Audio Control v2.0.0 Live Interface" width="94%" />
 </p>
 
 ---
 
 ## Download & Install (Ready to Use)
 
-Grab the latest Windows 10/11 x64 release from **[GitHub Releases](https://github.com/glickko/XYZ-Audio-Control/releases/latest)**:
+Grab the latest Windows 10/11 x64 release from **[GitHub Releases](https://github.com/glickko/XYZ-Audio-Control/releases/latest)** *(previous `v1.3.2` release remains available as backup)*:
 
-| Package | Best For | Virtual Driver (`XYZ Virtual In/Out`) |
+| Package | Best For | Bundled Direct Mic APO &amp; Virtual Driver |
 | :--- | :--- | :--- |
-| **`XYZ-Audio-Control-v1.3.2-Windows-x64-Setup.exe`** | Recommended — full install with Start Menu, optional Silent Tray auto-start, and clean uninstaller | Automatically installed &amp; configured during Setup |
-| **`XYZ-Audio-Control-v1.3.2-Windows-x64-Portable.zip`** | Extract anywhere and run `XYZ-Audio-Control.exe` (zero runtime prerequisites) | Click **`Setup XYZ Virtual`** inside the app for 1-click install |
+| **`XYZ-Audio-Control-v2.0.0-Windows-x64-Setup.exe`** | Recommended — full install with Start Menu, optional Silent Tray auto-start, and clean uninstaller | `XYZAudioAPO.dll` + AI Runtime + `XYZ Virtual In/Out` driver all bundled (`Install APO on Mic` 1-click inside app) |
+| **`XYZ-Audio-Control-v2.0.0-Windows-x64-Portable.zip`** | Extract anywhere and run `XYZ-Audio-Control.exe` (zero runtime prerequisites) | `XYZAudioAPO.dll` + AI Runtime + `XYZ Virtual In/Out` driver all bundled (1-click install inside app) |
 
 Verify downloads anytime with **`SHA256SUMS.txt`** attached to the release.
 
@@ -43,24 +43,35 @@ Verify downloads anytime with **`SHA256SUMS.txt`** attached to the release.
 
 ## Features
 
-- **Universal Microphone Control (Any Mic, Any Hardware):** Works with USB, 3.5mm, XLR interfaces, headsets, and Bluetooth mics. Controls Windows OS Mic Level (`0-100%`), Mute, Hardware Preamp Boost, and Hardware AGC when exposed.
-- **Anti-Auto-Drop (`Lock Vol`):** Watchdog prevents external apps, browsers, or games from secretly lowering your Windows microphone level.
-- **Standalone Dual Neural AI Noise Suppression:**
-  - **Multi-Mode AI Engine (`Full NC`, `BVC Pro`, `Lite NC`, `RNNoise`, live `VAD`)** — 100% self-contained inside XYZ-Audio Control's isolated runtime with zero conflict with any other application.
-  - Live **AI Strength (`0-100%`)**, **AI VAD Gate (`0-95%`)**, and **AI VAD Hold (`50-600 ms`)** controls.
-- **Zero-Crackle Studio Voice DSP Chain:** Primed zero-gap FIFO + continuous stateful resampler + 1ms high-resolution audio timer (`-12` to `+36 dB` Software Voice Boost, Rumble HPF, Noise Gate, 3-Band Vocal EQ, Soft-Knee Compressor with Makeup &amp; GR meter, Brickwall Clip Limiter).
-- **Dedicated `XYZ Virtual In` / `XYZ Virtual Out` Routing:** Built-in WHQL virtual audio driver setup creates isolated virtual endpoints ready for any voice chat, streaming, recording, meeting, or gaming app.
-- **Presets &amp; Smart Auto-Setup:** 7 recommended presets (`Clear Voice`, `Low Mic Rescue`, `Studio Broadcast`, `Gaming / BVC`, `Late Night Whisper`, `Streaming Vocal`, `Raw Bypass`), custom **Save Preset / Del** saved directly to portable `Data/presets.ini` and shown right in the Preset dropdown, plus **3.5s Auto-Setup** mic calibration.
-- **Live Dual dB Monitor + CPU-Save Mode:** Real-time Pre/Post Mic dBFS meters, waveform &amp; dB scope, Output Loopback 24-band spectrum, and Per-App live audio dB mixer — plus a 1-click **`[MONITOR ON/OFF]`** switch to pause meters and save CPU while keeping DSP &amp; routing active.
+- **Dual Routing Mode — Choose What Fits Your Workflow:**
+  - **Direct Mic (APO) Mode (Bundled `XYZAudioAPO.dll`):** Injects the full Voice DSP &amp; Neural AI engine directly into your real physical microphone inside the Windows Core Audio engine (`audiodg.exe`). Pick your real microphone directly in any voice chat, streaming, recording, or game app — DSP &amp; AI stay active **even when XYZ-Audio Control is closed**! Includes 1-click **`Install APO on Mic`** and **`Uninstall APO`** with automatic factory registry backup/restore.
+  - **Virtual XYZ (Cable) Mode:** Built-in WHQL virtual audio driver provisions dedicated **`XYZ Virtual In` / `XYZ Virtual Out`** endpoints for zero-driver-modification virtual routing.
+- **Intuitive Broadcast &amp; Social Loudness Monitoring (`ITU-R BS.1770 LUFS`):**
+  - Clear human-readable scale across **Raw Mic In**, **Final Voice Out**, and **Speaker / Display Audio**: **`-48 Quiet`** | **`-24 Soft`** | **`-14 YT/TT`** *(shaded green YouTube / TikTok / Spotify / Voice ideal zone)* | **`-6 Loud`** | **`0 MAX`** *(red clipping limit)*.
+  - Instant color-coded status badges (`SILENT`, `TOO QUIET`, `SOFT`, **`IDEAL -14`**, `LOUD / HOT`, `MAX 0dB CLIP!`), real-time 60 FPS GPU-composited meters, scrolling Pre/Post voice scope, 24-band output spectrum, and Per-App live audio dB mixer.
+  - 1-click **`[MONITOR ON/OFF]`** CPU-Save mode pauses visual meters and loopback while keeping DSP, AI, and routing 100% active.
+- **Standalone Multi-Model Neural AI Noise Suppression:**
+  - Built-in isolated neural AI engines (`Full NC`, `BVC Pro`, `Lite NC`, `RNNoise`, live `VAD`) with zero dependency on or conflict with any external application.
+  - Live **AI Strength (`0-100%`)**, **AI VAD Gate (`0-95%`)**, and **AI VAD Hold (`50-600 ms`)** tuning.
+- **Universal Microphone Hardware Control &amp; Studio Voice DSP:**
+  - Works with any USB, 3.5mm, XLR, headset, or Bluetooth microphone (OS Mic Level, Mute, Hardware Preamp Boost, Hardware AGC, Anti-Auto-Drop **`Lock Vol`**).
+  - Full real-time chain: `-12` to `+36 dB` Voice Boost, Rumble HPF, Noise Gate, 3-Band Vocal EQ (`Warmth` / `Clarity` / `Air`), Soft-Knee Compressor with Makeup &amp; Gain Reduction meter, and Brickwall Clip Limiter.
+- **Presets &amp; Smart Auto-Setup:** 7 built-in recommended presets, custom **`Save Preset` / `Del`** stored in portable `Data/presets.ini` right inside the Preset dropdown, plus **3.5s Auto-Setup** mic calibration.
 - **Global Hotkeys &amp; Silent Tray Auto-Start:** `Ctrl+Shift+M` (Mic Mute), `Ctrl+Shift+B` (DSP Bypass), System Tray minimization, and optional Windows startup (`--tray`).
 
 ---
 
 ## Quick Start
 
-1. Launch **XYZ-Audio Control** (`Setup` installs and configures `XYZ Virtual In/Out` automatically; on `Portable`, click **`Setup XYZ Virtual`** once).
-2. Select your physical microphone in **Input Mic**, click **`Clear Voice`** (or **`Low Mic Rescue`** for quiet mics) in the 1-click preset bar, and enable **`[ROUTE ON]`** + **`Lock Vol: ON`**.
-3. In your target voice, streaming, recording, or game application, select **`XYZ Virtual Out (VB-Audio Virtual Cable)`** as the **Input / Microphone Device** and turn off automatic gain control in that app so it does not fight your boosted level.
+### Option A — Direct Mic (APO) Mode *(Recommended)*
+1. Launch **XYZ-Audio Control**, select your physical microphone in **Input Mic**, and switch `Routing Mode` to **`Direct Mic (APO)`**.
+2. Click **`Install APO on Mic`** once (automatically backs up your mic's factory FX settings, installs `XYZAudioAPO.dll` + AI runtime, and restarts Windows Audio Service).
+3. Choose a preset (such as **`Clear Voice`** or **`Low Mic Rescue`**), aim for the green **`-14 YT/TT`** zone while speaking, and pick your **real physical microphone** directly in any app! You can even close XYZ-Audio Control and your voice processing stays active.
+
+### Option B — Virtual XYZ (Cable) Mode
+1. Switch `Routing Mode` to **`Virtual XYZ (Cable)`** (`Setup` installs `XYZ Virtual In/Out` automatically; on `Portable`, click **`Setup XYZ Virtual`** once).
+2. Enable **`[ROUTE ON]`** and **`Lock Vol: ON`**.
+3. Select **`XYZ Virtual Out (VB-Audio Virtual Cable)`** as the **Input / Microphone Device** in your target app and disable automatic gain control in that app.
 
 ---
 
