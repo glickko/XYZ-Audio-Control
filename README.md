@@ -34,8 +34,8 @@ Grab the latest Windows 10/11 x64 release from **[GitHub Releases](https://githu
 
 | Package | Best For | Virtual Driver (`XYZ Virtual In/Out`) |
 | :--- | :--- | :--- |
-| **`XYZ-Audio-Control-v1.3.0-Windows-x64-Setup.exe`** | Recommended — full install with Start Menu, optional Silent Tray auto-start, and clean uninstaller | Automatically installed &amp; configured during Setup |
-| **`XYZ-Audio-Control-v1.3.0-Windows-x64-Portable.zip`** | Extract anywhere and run `XYZ-Audio-Control.exe` (zero runtime prerequisites) | Click **`Setup XYZ Virtual`** inside the app for 1-click install |
+| **`XYZ-Audio-Control-v1.3.1-Windows-x64-Setup.exe`** | Recommended — full install with Start Menu, optional Silent Tray auto-start, and clean uninstaller | Automatically installed &amp; configured during Setup |
+| **`XYZ-Audio-Control-v1.3.1-Windows-x64-Portable.zip`** | Extract anywhere and run `XYZ-Audio-Control.exe` (zero runtime prerequisites) | Click **`Setup XYZ Virtual`** inside the app for 1-click install |
 
 Verify downloads anytime with **`SHA256SUMS.txt`** attached to the release.
 
@@ -51,7 +51,7 @@ Verify downloads anytime with **`SHA256SUMS.txt`** attached to the release.
   - Live **AI Strength (`0-100%`)**, **AI VAD Gate (`0-95%`)**, and **AI VAD Hold (`50-600 ms`)** controls.
 - **Zero-Crackle Studio Voice DSP Chain:** Primed zero-gap FIFO + continuous stateful resampler + 1ms high-resolution audio timer (`-12` to `+36 dB` Software Voice Boost, Rumble HPF, Noise Gate, 3-Band Vocal EQ, Soft-Knee Compressor with Makeup &amp; GR meter, Brickwall Clip Limiter).
 - **Dedicated `XYZ Virtual In` / `XYZ Virtual Out` Routing:** Built-in WHQL virtual audio driver setup creates isolated virtual endpoints ready for any voice chat, streaming, recording, meeting, or gaming app.
-- **Presets &amp; Smart Auto-Setup:** 7 recommended presets (`Clear Voice`, `Low Mic Rescue`, `Studio Broadcast`, `Gaming / Noisy Room`, `Late Night Whisper`, `Streaming`, `Raw Bypass`), custom **Save Preset / Delete**, and **3.5s Auto-Setup** mic calibration.
+- **1-Click Visible Preset Bar &amp; Smart Auto-Setup:** All 7 recommended presets (`Clear Voice`, `Low Mic Rescue`, `Studio Broadcast`, `Gaming / BVC`, `Late Night Whisper`, `Streaming Vocal`, `Raw Bypass`) and your custom saved presets are visible directly as 1-click buttons on the main screen — plus **+ Save Preset / Del** and **3.5s Auto-Setup** mic calibration.
 - **Live Dual dB Monitor + CPU-Save Mode:** Real-time Pre/Post Mic dBFS meters, waveform &amp; dB scope, Output Loopback 24-band spectrum, and Per-App live audio dB mixer — plus a 1-click **`[MONITOR ON/OFF]`** switch to pause meters and save CPU while keeping DSP &amp; routing active.
 - **Global Hotkeys &amp; Silent Tray Auto-Start:** `Ctrl+Shift+M` (Mic Mute), `Ctrl+Shift+B` (DSP Bypass), System Tray minimization, and optional Windows startup (`--tray`).
 
