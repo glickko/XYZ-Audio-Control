@@ -5,7 +5,7 @@
 <h1 align="center">XYZ-Audio Control</h1>
 
 <p align="center">
-  <strong>Universal Windows Microphone DSP, Dual Neural AI Noise Suppression (Krisp &amp; RNNoise), Dedicated Virtual Audio Routing, and Live dB Monitoring.</strong>
+  <strong>Universal Windows Microphone DSP, Dual Neural AI Noise Suppression, Dedicated Virtual Audio Routing, and Live dB Monitoring.</strong>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
   &nbsp;&middot;&nbsp;
   <a href="#features">Features</a>
   &nbsp;&middot;&nbsp;
-  <a href="#about-me">About Me (Glickko)</a>
+  <a href="#support">Support</a>
 </p>
 
 ---
@@ -45,9 +45,8 @@ Verify downloads anytime with **`SHA256SUMS.txt`** attached to the release.
 
 - **Universal Microphone Control (Any Mic, Any Hardware):** Works with USB, 3.5mm, XLR interfaces, headsets, and Bluetooth mics. Controls Windows OS Mic Level (`0-100%`), Mute, Hardware Preamp Boost, and Hardware AGC when exposed.
 - **Anti-Auto-Drop (`Lock Vol`):** Watchdog prevents external apps, browsers, or games from secretly lowering your Windows microphone level.
-- **Dual Standalone Neural AI Noise Suppression:**
-  - **Krisp AI (`Full NC`, `BVC Pro`, `Lite NC`, live `VAD`)** — 100% self-contained inside XYZ-Audio Control's private runtime with zero interaction or collision with any other application.
-  - **RNNoise Neural (`Built-In`)** — lightweight open-source neural denoiser available anytime.
+- **Standalone Dual Neural AI Noise Suppression:**
+  - **Multi-Mode AI Engine (`Full NC`, `BVC Pro`, `Lite NC`, `RNNoise`, live `VAD`)** — 100% self-contained inside XYZ-Audio Control's isolated runtime with zero conflict with any other application.
   - Live **AI Strength (`0-100%`)**, **AI VAD Gate (`0-95%`)**, and **AI VAD Hold (`50-600 ms`)** controls.
 - **Zero-Crackle Studio Voice DSP Chain:** Primed zero-gap FIFO + continuous stateful resampler + 1ms high-resolution audio timer (`-12` to `+36 dB` Software Voice Boost, Rumble HPF, Noise Gate, 3-Band Vocal EQ, Soft-Knee Compressor with Makeup &amp; GR meter, Brickwall Clip Limiter).
 - **Dedicated `XYZ Virtual In` / `XYZ Virtual Out` Routing:** Built-in WHQL virtual audio driver setup creates isolated virtual endpoints ready for any voice chat, streaming, recording, meeting, or gaming app.
@@ -60,16 +59,14 @@ Verify downloads anytime with **`SHA256SUMS.txt`** attached to the release.
 ## Quick Start
 
 1. Launch **XYZ-Audio Control** (`Setup` installs and configures `XYZ Virtual In/Out` automatically; on `Portable`, click **`Setup XYZ Virtual`** once).
-2. Select your physical microphone in **Input Mic**, pick **`Clear Voice (Recommended)`** (or **`Low Mic Rescue`** for quiet mics), click **Apply**, and enable **`[ROUTE ON]`** + **`Lock Vol: ON`**.
+2. Select your physical microphone in **Input Mic**, click **`Clear Voice`** (or **`Low Mic Rescue`** for quiet mics) in the 1-click preset bar, and enable **`[ROUTE ON]`** + **`Lock Vol: ON`**.
 3. In your target voice, streaming, recording, or game application, select **`XYZ Virtual Out (VB-Audio Virtual Cable)`** as the **Input / Microphone Device** and turn off automatic gain control in that app so it does not fight your boosted level.
 
 ---
 
-## About Me
+## Support
 
-Created by **Glickko** as part of **XYZ Project**.
-
+- **Ko-fi:** [https://ko-fi.com/glickko](https://ko-fi.com/glickko)
 - **Discord:** [https://discord.com/users/433936580701454347](https://discord.com/users/433936580701454347)
-- **Ko-fi (Support):** [https://ko-fi.com/glickko](https://ko-fi.com/glickko)
 
-> This project is distributed as **closed-source freeware** (`All Rights Reserved`). Prebuilt releases are freely available on GitHub Releases; the source repository is maintained privately.
+> Distributed as closed-source freeware (`All Rights Reserved`).
